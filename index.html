@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunahan Çaydar, PhD student in Civil Engineering at METU</title>
+<meta name="description" content="Tunahan Çaydar is a PhD student in Civil Engineering (Construction Engineering and Management) at Middle East Technical University, working on machine learning for construction management.">
+<meta name="author" content="Tunahan Çaydar">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Tunahan Çaydar">
+<meta property="og:description" content="PhD student in Civil Engineering at METU, applying machine learning to construction management.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C2D6B'/%3E%3Crect x='5' y='8' width='14' height='4' fill='%23F3F5F9'/%3E%3Crect x='11' y='14' width='9' height='4' fill='%23F3F5F9'/%3E%3Crect x='16' y='20' width='11' height='4' fill='%23D0202B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Tunahan Çaydar",
+  "jobTitle": "PhD student in Civil Engineering",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Middle East Technical University" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Middle East Technical University" },
+    { "@type": "CollegeOrUniversity", "name": "Bursa Technical University" }
+  ],
+  "email": "mailto:tunahan.caydar@gmail.com",
+  "knowsAbout": ["Machine learning", "Construction management", "Construction engineering"],
+  "sameAs": [
+    "https://orcid.org/0009-0008-8614-0931",
+    "https://scholar.google.com/citations?user=U33BtdUAAAAJ&hl=en",
+    "https://www.linkedin.com/in/tunahancaydar/"
+  ]
+}
+</script>
+<style>
+  /* =========================================================
+     Light theme = whiteprint (blue lines on white paper)
+     Dark theme  = blueprint (white lines on Prussian blue)
+     The markup colour is kept for the few lines that matter:
+     the ensemble average, milestones and today's date.
+     Layout rule: drawings (the plot, the schedule) span the
+     whole sheet; text sits in the right-hand column.
+     ========================================================= */
+  :root {
+    --paper: #F3F5F9;
+    --panel: #E8ECF4;
+    --sheet: #FFFFFF;
+    --ink: #1C2D6B;
+    --muted: #56638F;
+    --rule: #C5CCDE;
+    --faint: #DEE3EE;
+    --markup: #D0202B;
+    --on-ink: #F3F5F9;
+    --tint: rgba(28, 45, 107, .07);
+    --display: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+    --serif: "Literata", Georgia, "Times New Roman", serif;
+    --code: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #14306B;
+      --panel: #183872;
+      --sheet: #1B3D7B;
+      --ink: #EEF3FF;
+      --muted: #B3C3E8;
+      --rule: #3D5EA3;
+      --faint: #26478A;
+      --markup: #FFD166;
+      --on-ink: #14306B;
+      --tint: rgba(238, 243, 255, .08);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #14306B;
+    --panel: #183872;
+    --sheet: #1B3D7B;
+    --ink: #EEF3FF;
+    --muted: #B3C3E8;
+    --rule: #3D5EA3;
+    --faint: #26478A;
+    --markup: #FFD166;
+    --on-ink: #14306B;
+    --tint: rgba(238, 243, 255, .08);
+    color-scheme: dark;
+  }
+
+  /* ---------- Base ---------- */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: var(--ink); color: var(--paper); }
+  p { text-wrap: pretty; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid var(--markup); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+  .print-only { display: none; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+  .skip-link {
+    position: absolute; left: -999px; top: .75rem; z-index: 50;
+    background: var(--ink); color: var(--paper); padding: .5rem .9rem;
+    font-family: var(--display); font-weight: 600; text-decoration: none;
+  }
+  .skip-link:focus { left: .75rem; }
+  .wrap { max-width: 76rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3rem); }
+  .icon {
+    width: 1.1rem; height: 1.1rem; flex: none;
+    fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+  }
+
+  /* ---------- Navigation ---------- */
+  .site-nav {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-inner { display: flex; align-items: center; gap: 1.5rem; min-height: 3.6rem; }
+  .brand {
+    font-family: var(--display); font-weight: 700; font-size: 1.25rem;
+    letter-spacing: .02em; text-transform: uppercase;
+    color: var(--ink); text-decoration: none; white-space: nowrap;
+  }
+  .js .brand { opacity: 0; visibility: hidden; transition: opacity .25s ease, visibility .25s; }
+  .js .site-nav.is-scrolled .brand { opacity: 1; visibility: visible; }
+  .site-nav nav { margin-left: auto; min-width: 0; }
+  .nav-links {
+    display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0;
+    overflow-x: auto; scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    display: block; padding: .45rem 0 .3rem; border-bottom: 2px solid transparent;
+    font-family: var(--display); font-weight: 500; font-size: 1.1rem; line-height: 1.2;
+    color: var(--muted); text-decoration: none; white-space: nowrap;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a[aria-current="location"] { color: var(--ink); border-bottom-color: var(--ink); }
+  .theme-toggle {
+    display: inline-grid; place-items: center; flex: none;
+    width: 2.25rem; height: 2.25rem; border-radius: 50%;
+    border: 1px solid var(--rule); background: transparent; color: var(--ink); cursor: pointer;
+  }
+  .theme-toggle:hover { border-color: var(--ink); }
+  .theme-toggle .icon { width: 1.05rem; height: 1.05rem; stroke-width: 1.6; }
+
+  /* ---------- Hero ---------- */
+  .hero { padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(2.75rem, 5vw, 4rem); }
+  .name {
+    position: relative; margin: 0; padding-bottom: calc(.1em + 3px);
+    font-family: var(--display); font-weight: 700; text-transform: uppercase;
+    font-size: clamp(3.5rem, 12.5vw, 10.5rem); line-height: .86; letter-spacing: -.004em;
+  }
+  .name::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: var(--ink); transform-origin: left center;
+  }
+  .name-line > span { white-space: nowrap; }
+  .js .name-line { display: inline-block; white-space: nowrap; }
+  .js .name.is-stacked .name-line { display: block; white-space: normal; }
+  .js .name.is-stacked .name-line > span { display: block; width: fit-content; }
+
+  .hero-intro {
+    display: grid; grid-template-columns: minmax(0, 34rem) auto;
+    justify-content: space-between; align-items: end; gap: 1.5rem 3rem;
+    margin-top: clamp(1.25rem, 2.5vw, 1.75rem);
+  }
+  .lede { margin: 0; font-size: clamp(1.15rem, 1.9vw, 1.375rem); line-height: 1.45; }
+  .links {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end;
+    gap: .5rem 1.35rem; list-style: none; margin: 0; padding: 0; max-width: 38rem;
+  }
+  .links--start { justify-content: flex-start; max-width: none; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .6rem 1rem; border: 1.5px solid var(--ink); border-radius: 3px;
+    background: transparent; color: var(--ink); cursor: pointer;
+    font-family: var(--display); font-weight: 600; font-size: 1.1rem; line-height: 1.15;
+    letter-spacing: .01em; text-decoration: none;
+  }
+  .btn:hover { background: var(--ink); color: var(--on-ink); }
+  .btn-primary { background: var(--ink); color: var(--on-ink); }
+  .btn-primary:hover { background: transparent; color: var(--ink); }
+  .btn-small { padding: .4rem .75rem; font-size: 1rem; border-width: 1px; }
+  .btn-small .icon { width: 1rem; height: 1rem; }
+  .text-link {
+    display: inline-flex; align-items: center; gap: .4rem; padding-block: .3rem;
+    font-family: var(--display); font-weight: 500; font-size: 1.1rem; line-height: 1.2;
+    color: var(--ink); text-decoration: none;
+  }
+  .text-link:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+
+  /* ---------- Live bagging plot ---------- */
+  .plot { margin: clamp(1.25rem, 2.5vw, 1.75rem) 0 0; }
+  .section-grid > .plot { grid-column: 1 / -1; margin-top: clamp(1.75rem, 4vw, 3rem); }
+  .plot-bar {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: .75rem 2rem; margin-bottom: .75rem;
+  }
+  .plot-title { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.35rem; line-height: 1.2; }
+  .plot-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem 1.5rem; }
+  /* Two rows that share one x scale: error per number of trees, and the slider that picks it */
+  .inst {
+    display: grid; grid-template-columns: auto clamp(9rem, 17vw, 14rem) auto;
+    align-items: center; gap: .05rem .85rem;
+  }
+  .inst-label {
+    font-family: var(--display); font-weight: 500; font-size: 1.08rem; line-height: 1.2;
+    color: var(--muted); white-space: nowrap;
+  }
+  .inst-value {
+    min-width: 3.7em;
+    font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.2;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .spark { display: block; width: 100%; height: 2.4rem; }
+  .inst .range { width: 100%; }
+  .plot-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .if-fine { display: none; }
+  @media (hover: hover) and (pointer: fine) { .if-fine { display: inline; } }
+  .range {
+    -webkit-appearance: none; appearance: none;
+    width: clamp(8rem, 16vw, 13rem); height: 1.75rem; margin: 0;
+    background: transparent; cursor: pointer;
+  }
+  .range::-webkit-slider-runnable-track {
+    height: 2px;
+    background:
+      repeating-linear-gradient(to right, var(--ink) 0 1px, transparent 1px calc((100% - 1px) / 39)) 0 0 / 100% 2px no-repeat,
+      var(--rule);
+  }
+  .range::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; box-sizing: border-box;
+    width: .8rem; height: 1.25rem; margin-top: calc(-.625rem + 1px);
+    background: var(--ink); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--ink);
+  }
+  .range::-moz-range-track { height: 2px; background: var(--rule); }
+  .range::-moz-range-progress { height: 2px; background: var(--ink); }
+  .range::-moz-range-thumb {
+    box-sizing: border-box; width: .8rem; height: 1.25rem; border-radius: 0;
+    background: var(--ink); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--ink);
+  }
+  .range:focus-visible { outline: 2px solid var(--markup); outline-offset: 4px; }
+  .plot-frame {
+    height: clamp(15rem, 28vw, 22rem);
+    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  }
+  .plot canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
+  .plot figcaption { margin-top: .85rem; }
+  .plot-note { margin: 0; max-width: 50rem; font-size: .95rem; line-height: 1.55; color: var(--muted); }
+  .sw {
+    display: inline-block; width: 1.45em; height: .8em; margin-inline: .2em .3em; vertical-align: -.02em;
+    fill: none; stroke: var(--ink); stroke-width: 1.3;
+  }
+  .sw-avg { stroke: var(--markup); stroke-width: 2.8; stroke-linecap: round; }
+  .sw-dot { width: .8em; stroke-width: 1.4; }
+  .sw-dot.is-big { fill: var(--ink); stroke: none; }
+  html:not(.js) .plot { display: none; }
+
+  /* ---------- Sections ---------- */
+  .section { border-top: 1px solid var(--rule); padding-block: clamp(3rem, 7vw, 5rem); }
+  .section-grid {
+    display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+    gap: 1.25rem clamp(2rem, 5vw, 4rem);
+  }
+  h2 {
+    margin: 0;
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(1.9rem, 3.4vw, 2.5rem); line-height: 1; letter-spacing: -.005em;
+  }
+  .section-grid > h2 { align-self: start; position: sticky; top: 5.25rem; }
+  .prose p { max-width: 36rem; margin: 0 0 1.1em; }
+  .prose p:last-child { margin-bottom: 0; }
+  #about .prose p:first-child { max-width: 40rem; font-size: clamp(1.15rem, 1.7vw, 1.3rem); line-height: 1.5; }
+
+  .statement {
+    max-width: 34rem; margin: 0 0 1.5rem !important;
+    font-family: var(--display); font-weight: 500;
+    font-size: clamp(1.7rem, 3.2vw, 2.35rem); line-height: 1.12;
+    text-wrap: balance;
+  }
+  .topics { max-width: 36rem; margin: 0 0 1.4rem; padding-left: 1.2rem; }
+  .topics li { margin: .2rem 0; }
+  .steps {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem clamp(1.25rem, 3vw, 2.25rem);
+    max-width: 52rem; list-style: none; margin: 1.5rem 0 0; padding: 0; counter-reset: step;
+  }
+  .steps li { padding-top: 1rem; border-top: 1px solid var(--rule); }
+  .step-art { display: block; width: 100%; max-width: 8.5rem; height: auto; margin-bottom: .9rem; overflow: visible; color: var(--ink); }
+  .step-art .avg { stroke: var(--markup); }
+  .steps h3 {
+    display: flex; align-items: baseline; gap: .55rem; margin: 0 0 .35rem;
+    font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.1;
+  }
+  .steps h3::before { counter-increment: step; content: counter(step); font-weight: 500; color: var(--muted); }
+  .prose .steps p { max-width: none; margin: 0; font-size: .95rem; line-height: 1.55; }
+
+  /* ---------- Thesis: drawing title block ---------- */
+  .thesis { background: var(--panel); }
+  .titleblock { max-width: 54rem; background: var(--sheet); border: 1.5px solid var(--ink); }
+  .tb-title { padding: clamp(1.1rem, 2.5vw, 1.6rem) clamp(1.1rem, 2.5vw, 1.6rem) clamp(1.25rem, 2.5vw, 1.6rem); }
+  .thesis-title {
+    max-width: 42rem; margin: 0 0 1.25rem;
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(1.65rem, 3.3vw, 2.5rem); line-height: 1.07;
+    text-wrap: balance;
+  }
+  .tb-meta {
+    display: grid; grid-template-columns: 1.05fr 1.35fr 1.75fr .55fr;
+    margin: 0; border-top: 1.5px solid var(--ink);
+  }
+  .tb-meta > div { min-width: 0; padding: .6rem .9rem .75rem; border-right: 1px solid var(--ink); }
+  .tb-meta > div:last-child { border-right: 0; }
+  .tb-meta dt { font-family: var(--display); font-weight: 500; font-size: 1rem; line-height: 1.2; color: var(--muted); }
+  .tb-meta dd { margin: .2rem 0 0; font-size: .98rem; font-weight: 500; line-height: 1.35; }
+  .cite { border-top: 1.5px solid var(--ink); }
+  .cite-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem;
+    padding: .35rem .6rem .35rem .9rem; border-bottom: 1px solid var(--rule);
+  }
+  .tabs { display: flex; gap: 1.1rem; }
+  .tab {
+    padding: .45rem 0 .3rem; border: 0; border-bottom: 2px solid transparent;
+    background: transparent; color: var(--muted); cursor: pointer;
+    font-family: var(--display); font-size: 1.05rem; font-weight: 600;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  .cite-body { padding: 1rem 1.15rem 1.15rem .9rem; }
+  .cite-body p {
+    margin: 0; padding-left: 1.5em; text-indent: -1.5em;
+    font-size: .98rem; line-height: 1.6; overflow-wrap: anywhere;
+  }
+  .cite-body pre {
+    margin: 0; overflow-x: auto; white-space: pre;
+    font-family: var(--code); font-size: .8rem; line-height: 1.6;
+  }
+  .status { min-height: 1.3em; margin: .65rem 0 0; font-family: var(--display); font-size: 1.02rem; color: var(--muted); }
+
+  /* ---------- Timeline: full-width schedule chart ---------- */
+  .section-grid.timeline-grid > h2 { position: static; align-self: end; }
+  .gantt-legend {
+    align-self: end; justify-content: flex-end;
+    display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; list-style: none; margin: 0; padding: 0;
+    font-family: var(--display); font-size: 1.05rem; line-height: 1.2; color: var(--muted);
+  }
+  .gantt-legend li { display: inline-flex; align-items: center; gap: .5rem; }
+  .key { display: inline-block; flex: none; }
+  .key-edu { width: 1.5rem; height: .65rem; background: var(--ink); }
+  .key-work {
+    width: 1.5rem; height: .65rem; box-shadow: inset 0 0 0 1.5px var(--ink);
+    background: repeating-linear-gradient(135deg, var(--ink) 0 1px, transparent 1px 4px);
+  }
+  .key-ms { width: .6rem; height: .6rem; margin-inline: .2rem; background: var(--markup); transform: rotate(45deg); }
+
+  .gantt { grid-column: 1 / -1; margin-top: .35rem; border: 1.5px solid var(--ink); background: var(--sheet); }
+  .g-head, .g-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 5.4rem 5.4rem minmax(0, 1.9fr);
+    grid-template-areas: "info start end track";
+  }
+  .g-row--group { grid-template-areas: "info info info track"; }
+  .g-info { grid-area: info; }
+  .g-start { grid-area: start; }
+  .g-end { grid-area: end; }
+  .g-track, .g-scale { grid-area: track; }
+
+  .g-head { border-bottom: 1.5px solid var(--ink); }
+  .g-head > div:not(.g-scale) {
+    padding: .55rem .75rem; border-right: 1px solid var(--rule);
+    font-family: var(--display); font-weight: 500; font-size: 1.02rem; color: var(--muted);
+  }
+  .g-scale { position: relative; height: 3.1rem; }
+  .g-year {
+    position: absolute; top: 0; bottom: 0; padding: .45rem 0 0 .4rem;
+    border-left: 1px solid var(--faint);
+    font-family: var(--display); font-weight: 500; font-size: 1rem; line-height: 1.2;
+    color: var(--muted); font-variant-numeric: tabular-nums;
+  }
+  .y-short { display: none; }
+  .g-now {
+    position: absolute; bottom: .15rem; left: var(--today, 100%); transform: translateX(-50%);
+    padding: 0 .3rem; background: var(--sheet);
+    font-family: var(--display); font-weight: 600; font-size: .98rem; line-height: 1.2;
+    color: var(--markup);
+  }
+
+  .g-list { list-style: none; margin: 0; padding: 0; }
+  .g-row { border-bottom: 1px solid var(--rule); }
+  .g-group:last-child .g-list > .g-row:last-child { border-bottom: 0; }
+  .g-row--group { background: var(--tint); }
+  .g-row--group h3 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.3rem; line-height: 1.1; }
+  .g-row--group .g-info { padding-block: .6rem; }
+  .g-info { min-width: 0; padding: .85rem 1rem .95rem; border-right: 1px solid var(--rule); }
+  /* University logos, embedded so the page needs no extra files */
+  .g-info.has-logo { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); column-gap: .85rem; align-content: start; }
+  .g-info.has-logo > :not(.org-logo) { grid-column: 2; }
+  .org-logo {
+    grid-column: 1; grid-row: 1 / span 4; align-self: start;
+    display: grid; place-items: center; width: 2.9rem; height: 2.9rem; margin-top: .1rem; padding: .3rem;
+    background: #fff no-repeat center / contain; background-origin: content-box;
+    border: 1px solid var(--rule); border-radius: 3px;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .org-logo--metu { background-image: url("data:image/png;base64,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"); }
+  .org-logo--btu { background-image: url("data:image/png;base64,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"); }
+  .org-logo--anadolu { background-image: url("data:image/png;base64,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"); }
+  /* Internships have no institution logo: a construction-site drawing in the Skills
+     line style, on the same white tile, so every row's text starts at the same place */
+  .org-logo--site { color: #1C2D6B; }
+  .org-logo svg {
+    display: block; width: 100%; height: 100%; overflow: visible;
+    fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .org-logo svg .thin { stroke-width: 1; }
+  .g-start, .g-end {
+    padding: .95rem .75rem; border-right: 1px solid var(--rule);
+    font-family: var(--display); font-weight: 500; font-size: 1.05rem; line-height: 1.2;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .g-row h4 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.15; }
+  .where { margin: .2rem 0 0; font-size: .93rem; font-style: italic; line-height: 1.45; color: var(--muted); }
+  .g-notes { margin: .35rem 0 0; padding-left: 1.05rem; font-size: .93rem; line-height: 1.45; }
+  .g-notes li { margin: .1rem 0; }
+
+  .g-track {
+    position: relative; min-height: 2.75rem;
+    background-image: linear-gradient(to right, var(--faint) 1px, transparent 1px);
+    background-size: calc(100% / var(--years, 11)) 100%;
+  }
+  .g-track::after {
+    content: ""; position: absolute; top: 0; bottom: 0; left: var(--today, 100%);
+    border-left: 2px dashed var(--markup); pointer-events: none;
+  }
+  .bar {
+    position: absolute; top: 1.56rem; height: .8rem; min-width: 4px;
+    transform: translateY(-50%); background: var(--ink);
+  }
+  .g-row[data-kind="work"] .bar {
+    background: repeating-linear-gradient(135deg, var(--ink) 0 1px, transparent 1px 4px);
+    box-shadow: inset 0 0 0 1.5px var(--ink);
+  }
+  .bar.is-ongoing::after {
+    content: ""; position: absolute; left: 100%; top: 0; bottom: 0; width: 2.25rem;
+    background: repeating-linear-gradient(135deg, var(--ink) 0 1.5px, transparent 1.5px 4.5px);
+    -webkit-mask-image: linear-gradient(to right, #000, transparent);
+            mask-image: linear-gradient(to right, #000, transparent);
+  }
+  .ms { position: absolute; top: 1.56rem; width: 0; height: 0; z-index: 1; }
+  .ms::before {
+    content: ""; position: absolute; left: -.42rem; top: -.42rem; width: .84rem; height: .84rem;
+    background: var(--markup); box-shadow: 0 0 0 2px var(--sheet); transform: rotate(45deg);
+  }
+  .ms-label {
+    position: absolute; left: .75rem; top: 0; transform: translateY(-50%);
+    font-family: var(--display); font-weight: 600; font-size: .98rem; line-height: 1.1;
+    color: var(--markup); white-space: nowrap;
+  }
+  .g-row:target { animation: flash 2.2s ease-out; }
+  @keyframes flash { from { background-color: var(--tint); } }
+  html:not(.js) .g-head, html:not(.js) .g-track, html:not(.js) .gantt-legend { display: none; }
+  html:not(.js) .g-row { grid-template-columns: minmax(0, 1fr) 5.4rem 5.4rem; grid-template-areas: "info start end"; }
+  html:not(.js) .g-row--group { grid-template-areas: "info info info"; }
+  html:not(.js) .g-end { border-right: 0; }
+
+  /* ---------- Skills ---------- */
+  .skill-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 2.5rem; }
+  /* Each group: the drawing on the left of the title, the tools under the title.
+     Groups share their rows with the parent grid, so in each row of groups the
+     titles start on one line and the tool lists start on one line, even when one
+     title wraps. */
+  .skill-groups > div {
+    --k: .06875rem;
+    display: grid; grid-template-columns: calc(46 * var(--k)) minmax(0, 1fr);
+    align-content: start; gap: .45rem .8rem;
+    padding-top: .8rem; border-top: 2px solid var(--ink);
+  }
+  @supports (grid-template-rows: subgrid) {
+    .skill-groups > div { grid-row: span 2; grid-template-rows: subgrid; }
+  }
+  .skill-groups h3 {
+    grid-column: 2; grid-row: 1; align-self: start; margin: 0;
+    padding-top: calc((28 * var(--k) - 1.5rem) / 2);   /* first line centred on the drawing slot */
+    font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.2;
+  }
+  .skill-groups ul { grid-column: 2; grid-row: 2; margin-top: 0; }
+  /* A small line drawing for each group, in the site's drawing style. Each one is
+     cropped to its own edges (--w by --h drawing units) and drawn at one shared scale
+     (--k per unit). Each sits centred in a slot as wide as the widest drawing and
+     28 units tall, so every title starts at the same place and height. */
+  .skill-fig {
+    grid-column: 1; grid-row: 1; justify-self: center; align-self: start;
+    display: block; width: calc(var(--w) * var(--k)); height: calc(var(--h) * var(--k));
+    margin: calc((28 - var(--h)) * var(--k) / 2) 0; overflow: visible; color: var(--ink);
+    fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .skill-fig * { vector-effect: non-scaling-stroke; }
+  .skill-fig .fill { fill: currentColor; stroke: none; }
+  .skill-fig .thin { stroke-width: 1; }
+  .skill-fig .trend { stroke: var(--markup); stroke-width: 2.2; }
+  .skill-fig .cover { fill: var(--paper); }
+  .skill-fig text { fill: currentColor; stroke: none; font-family: var(--display); font-weight: 700; font-size: 9.5px; letter-spacing: .02em; }
+  .skill-groups ul { list-style: none; margin-bottom: 0; margin-inline: 0; padding: 0; }
+  .skill-groups li { padding: .15rem 0; }
+  @media (max-width: 960px) { .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .skill-groups { grid-template-columns: minmax(0, 1fr); } }
+
+  /* ---------- Contact ---------- */
+  .contact-lead { margin: 0; }
+  .big-email {
+    display: inline-block; margin: .3rem 0 .8rem;
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(1.75rem, 5.6vw, 4.25rem); line-height: 1.05;
+    color: var(--ink); text-decoration-thickness: 2px; text-underline-offset: .14em;
+    overflow-wrap: anywhere;
+  }
+  .big-email:hover { text-decoration-color: var(--markup); }
+  .contact-note { margin: 0 0 1.75rem; color: var(--muted); }
+  .ref { width: min(100%, 26rem); margin-top: clamp(2.5rem, 5vw, 3.5rem); padding-top: .55rem; border-top: 2px solid var(--ink); }
+  .ref h3 { margin: 0 0 .5rem; font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.2; }
+  .ref p { margin: .1rem 0 0; }
+  .ref-name { font-weight: 600; }
+
+  .site-footer { border-top: 1px solid var(--rule); padding-block: 1.5rem 2.5rem; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+  .site-footer p, .site-footer a { margin: 0; font-family: var(--display); font-size: 1.05rem; color: var(--muted); }
+  .site-footer a:hover { color: var(--ink); }
+
+  /* ---------- Motion ----------
+     Drawings are plotted; text never moves. The rule under the name draws in once,
+     the Timeline plays from 2017 to today when it comes into view (script below),
+     and the Research step drawings plot in. Switching themes fades between
+     whiteprint and blueprint. All of it is off when reduced motion is preferred. */
+  /* Timeline: pointing at a row brings its bar forward and fades the others */
+  @media (hover: hover) {
+    .g-row[data-start] { transition: background-color .2s ease; }
+    .g-row[data-start]:is(:hover, :focus-within) { background-color: var(--tint); }
+    .gantt .bar { transition: opacity .2s ease; }
+    .gantt:has(.g-row[data-start]:is(:hover, :focus-within)) .g-row[data-start]:not(:hover, :focus-within) .bar,
+    .gantt:has(.g-row[data-start]:is(:hover, :focus-within)) .g-row[data-start]:not(:hover, :focus-within) .ms:not(.is-waiting) { opacity: .25; }
+  }
+
+  /* Thesis: a markup ring on the title block when a link brings you there */
+  .titleblock.is-arriving { box-shadow: 0 0 0 3px var(--markup); }
+  @keyframes arrive { from { box-shadow: 0 0 0 3px var(--markup); } to { box-shadow: 0 0 0 3px transparent; } }
+
+  /* Copy citation: the button confirms with a tick */
+  .icon-check path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+  @keyframes tick { from { stroke-dashoffset: 1; } }
+
+  /* Only the reveal is animated: hiding (before playback) is instant */
+  .ms { transition: opacity .2s ease, scale .4s cubic-bezier(.34, 1.56, .64, 1); }
+  .ms.is-waiting { opacity: 0; scale: .2; transition: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .js .name::after { animation: plot-x 1.1s cubic-bezier(.65, 0, .35, 1) .15s both; }
+    .theme-toggle .icon { transition: transform .5s cubic-bezier(.65, 0, .35, 1); }
+    .titleblock.is-arriving { animation: arrive 2.4s ease-out .35s both; }
+    .icon-check path { animation: tick .35s ease-out .05s both; }
+
+    /* Research: the three step drawings plot in, left to right, one after another */
+
+    .steps.is-waiting .step-art { clip-path: inset(0 100% 0 0); }
+    .steps:not(.is-waiting) .step-art {
+      clip-path: inset(0);
+      transition: clip-path .75s cubic-bezier(.65, 0, .35, 1) var(--d, 0s);
+    }
+    .steps > li:nth-child(2) { --d: .45s; }
+    .steps > li:nth-child(3) { --d: .9s; }
+    .btn { transition: background-color .15s ease, color .15s ease; }
+
+    .theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after {
+      transition: background-color .45s ease, color .45s ease, border-color .45s ease,
+                  fill .45s ease, stroke .45s ease, box-shadow .45s ease !important;
+    }
+    .theme-fade .theme-toggle .icon { transition: transform .5s cubic-bezier(.65, 0, .35, 1) !important; }
+  }
+  @keyframes plot-x { from { scale: 0 1; } }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px) {
+    .hero-intro { grid-template-columns: minmax(0, 1fr); align-items: start; }
+    .links { justify-content: flex-start; }
+    .g-head, .g-row { grid-template-columns: minmax(0, 1fr) 5rem 5rem minmax(0, 1.4fr); }
+  }
+  @media (max-width: 760px) {
+    html { scroll-padding-top: 6.5rem; }
+    .nav-inner { flex-wrap: wrap; gap: .2rem 1rem; padding-block: .55rem .1rem; }
+    .theme-toggle { margin-left: auto; }
+    .site-nav nav { order: 3; width: 100%; margin-left: 0; }
+    .nav-links {
+      -webkit-mask-image: linear-gradient(to right, #000 82%, transparent);
+              mask-image: linear-gradient(to right, #000 82%, transparent);
+      padding-right: 2rem;
+    }
+    .section-grid { grid-template-columns: minmax(0, 1fr); }
+    .section-grid > h2 { position: static; }
+    .gantt-legend { justify-content: flex-start; }
+
+    .plot-controls, .inst { width: 100%; }
+    .inst { grid-template-columns: auto minmax(0, 1fr) auto; }
+
+    .tb-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tb-meta > div:nth-child(2n) { border-right: 0; }
+    .tb-meta > div:nth-child(-n+2) { border-bottom: 1px solid var(--ink); }
+
+    .g-head, .g-row {
+      grid-template-columns: auto auto minmax(0, 1fr);
+      grid-template-areas: "info info info" "start end ." "track track track";
+    }
+    .g-head { grid-template-areas: "track track track"; }
+    .g-head > div:not(.g-scale) { display: none; }
+    .g-row--group { grid-template-areas: "info info info"; }
+    .g-row--group .g-track { display: none; }
+    .g-info, .g-start, .g-end { border-right: 0; }
+    .g-info { padding-bottom: .3rem; }
+    .g-start { padding: 0 0 .6rem 1rem; }
+    .g-end { padding: 0 0 .6rem .35rem; }
+    .g-end::before { content: "– "; content: "– " / ""; }
+    .g-scale { margin-inline: 1rem; }
+    .g-track { min-height: 2.1rem; margin: 0 1rem .9rem; }
+    .bar, .ms { top: 50%; }
+    .g-year { padding-left: .2rem; font-size: .9rem; }
+    .y-full { display: none; }
+    .y-short { display: inline; }
+    html:not(.js) .g-row { grid-template-columns: auto auto minmax(0, 1fr); grid-template-areas: "info info info" "start end ."; }
+  }
+  @media (max-width: 520px) {
+    .ms-label { display: none; }
+  }
+  @media (max-width: 640px) {
+    .steps { grid-template-columns: minmax(0, 1fr); }
+    .step-art { max-width: 7rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .js .brand { transition: none; }
+    .g-row:target { animation: none; background-color: var(--tint); }
+  }
+
+  /* ---------- Print ----------
+     Printing or "Save as PDF" gives a document version of the page: one column,
+     whiteprint colours, every drawing in its finished state, and the profile links
+     written out so they still work on paper. */
+  @media print {
+    @page { size: A4; margin: 14mm 13mm 15mm; }
+    :root:root:root {
+      --paper: #fff; --panel: #fff; --sheet: #fff; --ink: #1C2D6B; --muted: #4F5B82;
+      --rule: #C5CCDE; --faint: #E3E7EF; --markup: #D0202B; --tint: #EEF1F7; --on-ink: #fff;
+      color-scheme: light;
+    }
+    .print-only { display: revert !important; }
+    .screen-only, .site-nav, .skip-link, .links, .tabs, #copy-cite, .status, .theme-toggle,
+    .tb-title .btn, .foot a, .plot-controls { display: none !important; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-padding-top: 0; }
+    body { background: #fff; }
+
+    /* Header: the name at document size, then the summary and the contact details */
+    .hero { padding-block: 0 1.4rem; }
+    .js .name { font-size: 5.5rem !important; }
+    .js .name.is-stacked .name-line { display: inline-block; white-space: nowrap; }
+    .js .name.is-stacked .name-line > span { display: inline; }
+    .hero-intro { grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
+    .lede { max-width: 42rem; }
+    .print-contact {
+      display: grid !important; grid-template-columns: repeat(3, auto); justify-content: start;
+      gap: .55rem 2.5rem; margin: 1.1rem 0 0;
+    }
+    .print-contact dt { font-family: var(--display); font-weight: 500; font-size: .95rem; line-height: 1.2; color: var(--muted); }
+    .print-contact dd { margin: .1rem 0 0; font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.25; }
+    .print-contact a { text-decoration: none; }
+
+    /* Sections: heading above content, in one column */
+    .section { padding-block: 1.5rem; }
+    .section-grid { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+    .section-grid > h2, .section-aside { position: static; }
+    h2 { font-size: 1.85rem; break-after: avoid; }
+    .thesis { background: none; }
+
+    /* Keep these whole across page breaks */
+    .plot, .steps > li, .titleblock, .g-row, .g-head, .skill-groups, .ref, .prose p { break-inside: avoid; }
+    .g-row--group { break-after: avoid; }
+
+    /* Page plan: the Timeline gets its own page, Skills and Contact stay whole */
+    #timeline { break-before: page; }
+    #skills, #contact { break-inside: avoid; }
+    .g-head, .g-row { grid-template-columns: minmax(0, 1.4fr) 4.5rem 4.5rem minmax(0, 1.5fr); }
+    .y-full { display: none; }
+    .y-short { display: inline; }
+    .ms-label { padding-right: .2rem; background: #fff; }
+    .g-row--group { grid-template-areas: "info info info track"; }
+
+    .plot-frame { height: 6.4cm; }
+    .plot-bar { margin-bottom: .5rem; }
+    .gantt, .bar, .ms::before, .g-track, .g-row--group, .org-logo { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .big-email { font-size: 2.1rem; }
+    .ref { margin-top: 1.75rem; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M5.8 16.2c.6-1.4 1.8-2.2 3.2-2.2s2.6.8 3.2 2.2"/><path d="M14.5 10h4M14.5 13.5h4"/></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M2 9.5 12 4.5l10 5-10 5z"/><path d="M6 11.5v4.3c0 1.5 2.7 2.7 6 2.7s6-1.2 6-2.7v-4.3"/><path d="M22 9.5v5"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/><path d="M3 12.5h18"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10.5 5 5 5-5"/><path d="M4.5 19.5h15"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Tunahan Çaydar</a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#thesis">Thesis</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch theme">
+      <svg class="icon" aria-hidden="true"><use href="#i-theme"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="wrap">
+      <h1 class="name"><span class="name-line"><span>Tunahan</span> <span>Çaydar</span></span></h1>
+
+      <div class="hero-intro">
+        <p class="lede">PhD student in Civil Engineering at Middle East Technical University, applying machine learning to construction management.</p>
+        <ul class="links" aria-label="CV download and profiles">
+          <li><a class="btn btn-primary" href="Tunahan_Caydar_CV.pdf" download="Tunahan_Caydar_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV (PDF)</a></li>
+          <li><a class="text-link" href="https://orcid.org/0009-0008-8614-0931" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-id"/></svg><span>ORCID</span></a></li>
+          <li><a class="text-link" href="https://scholar.google.com/citations?user=U33BtdUAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg><span>Google Scholar</span></a></li>
+          <li><a class="text-link" href="https://www.linkedin.com/in/tunahancaydar/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span>LinkedIn</span></a></li>
+          <li><a class="text-link" href="mailto:tunahan.caydar@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email</span></a></li>
+        </ul>
+      </div>
+
+      <dl class="print-only print-contact">
+        <div><dt>Email</dt><dd><a href="mailto:tunahan.caydar@gmail.com">tunahan.caydar@gmail.com</a></dd></div>
+        <div><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0008-8614-0931">0009-0008-8614-0931</a></dd></div>
+        <div><dt>Location</dt><dd>Ankara, Türkiye</dd></div>
+        <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=U33BtdUAAAAJ&amp;hl=en">scholar.google.com/citations?user=U33BtdUAAAAJ</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/tunahancaydar/">linkedin.com/in/tunahancaydar</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap section-grid">
+      <h2 id="about-title">About</h2>
+      <div class="prose">
+        <p>I’m a PhD student in the Construction Engineering and Management Division of the Department of Civil Engineering at Middle East Technical University (METU) in Ankara. I completed my M.S. in the same division in September 2025 and began my PhD that same month.</p>
+        <p>Before METU, I studied Civil Engineering at Bursa Technical University, graduating with high honors in 2022. I ranked first in the university among 1,552 students from 27 departments. Alongside my engineering degrees, I’m also studying Business Administration at Anadolu University.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="wrap section-grid">
+      <h2 id="research-title">Research</h2>
+      <div class="prose">
+        <p class="statement">My main research interest is the application of machine learning in construction management.</p>
+        <p>As a PhD student, I work on a range of machine learning applications in construction management. For my master’s thesis, I developed an intentionally biased bootstrap aggregated artificial intelligence method for construction management prediction. Topics I’ve worked on include:</p>
+        <ul class="topics">
+          <li>Ensemble learning and bootstrap aggregation (bagging)</li>
+          <li>Prediction models for construction management</li>
+        </ul>
+        <p>My thesis builds on bootstrap aggregation, or bagging, which works in three steps. <span class="screen-only">The plot below runs it live on synthetic data.</span><span class="print-only">The figure below shows it on synthetic data.</span></p>
+        <ol class="steps">
+          <li>
+            <svg class="step-art" viewBox="0 0 120 44" aria-hidden="true">
+              <g fill="currentColor"><circle cx="8" cy="24" r="3.2"/><circle cx="25" cy="24" r="5.2"/><circle cx="59" cy="24" r="3.2"/><circle cx="93" cy="24" r="5.2"/><circle cx="110" cy="24" r="3.2"/></g>
+              <g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="42" cy="24" r="3.2"/><circle cx="76" cy="24" r="3.2"/></g>
+            </svg>
+            <h3>Resample</h3>
+            <p>Draw a new training set of the same size from the data, with replacement. Some points repeat and others are left out.</p>
+          </li>
+          <li>
+            <svg class="step-art" viewBox="0 0 120 44" aria-hidden="true">
+              <path d="M2 36H30V25H58V30H86V12H118" fill="none" stroke="currentColor" stroke-width="2"/>
+              <g fill="currentColor"><circle cx="12" cy="40" r="2.3"/><circle cx="22" cy="32" r="2.3"/><circle cx="40" cy="22" r="2.3"/><circle cx="52" cy="28" r="2.3"/><circle cx="70" cy="33" r="2.3"/><circle cx="80" cy="27" r="2.3"/><circle cx="98" cy="9" r="2.3"/><circle cx="110" cy="15" r="2.3"/></g>
+            </svg>
+            <h3>Train</h3>
+            <p>Fit one model to each resample. Here each model is a small regression tree, so its prediction is a staircase.</p>
+          </li>
+          <li>
+            <svg class="step-art" viewBox="0 0 120 44" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1" opacity=".4"><path d="M2 37H26V26H60V29H84V14H118"/><path d="M2 34H34V23H54V31H90V11H118"/><path d="M2 36H22V28H64V27H80V16H118"/></g>
+              <path class="avg" d="M2 35.5C20 35.5 28 26 44 26S70 29 82 21S102 13 118 13" fill="none" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>
+            <h3>Average</h3>
+            <p>Predict with the mean of all the models. Their individual errors partly cancel out, so the combined estimate is steadier.</p>
+          </li>
+        </ol>
+      </div>
+
+      <figure class="plot" aria-labelledby="plot-title">
+        <div class="plot-bar">
+          <p class="plot-title" id="plot-title"><span class="screen-only">Bagging, drawn live</span><span class="print-only">Bagging on synthetic data</span></p>
+          <div class="plot-controls">
+            <div class="inst">
+              <span class="inst-label" id="bag-err-label">Error vs one tree</span>
+              <canvas class="spark" id="bag-spark" aria-hidden="true"></canvas>
+              <output class="inst-value" id="bag-err" aria-labelledby="bag-err-label" aria-live="off">&ndash;</output>
+              <label class="inst-label" for="bag-trees">Trees in the average</label>
+              <input class="range" type="range" id="bag-trees" min="1" max="40" step="1" value="40">
+              <output class="inst-value" id="bag-count" for="bag-trees" aria-live="off">40 of 40</output>
+            </div>
+            <div class="plot-buttons">
+              <button class="btn btn-small" type="button" id="bag-reset" hidden>Reset points</button>
+              <button class="btn btn-small" type="button" id="bag-run"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>Resample</button>
+            </div>
+          </div>
+        </div>
+        <div class="plot-frame">
+          <canvas id="bag-canvas" role="img" aria-label="Plot of step-shaped regression trees, each trained on a bootstrap resample of the same points, and the smoother curve formed by their average. With a mouse, points can be dragged up or down."></canvas>
+        </div>
+        <figcaption>
+          <p class="plot-note print-only">Each thin line is a regression tree trained on a bootstrap resample of these points; the bold red line is their average, which is smoother and steadier than any single tree.</p>
+          <p class="plot-note screen-only">Each thin line<svg class="sw" viewBox="0 0 22 12" aria-hidden="true"><path d="M1 9.5h6v-6h7v4h7"/></svg>is a regression tree trained on a bootstrap resample of these points; the bold line<svg class="sw sw-avg" viewBox="0 0 22 12" aria-hidden="true"><path d="M2 9c6 0 8-6 18-6"/></svg>is their average. Hollow points<svg class="sw sw-dot" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6.5" r="3.6"/></svg>were left out of the highlighted tree’s resample, and larger points<svg class="sw sw-dot is-big" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6.5" r="4.8"/></svg>were drawn more than once. The error chart scores each point only with trees that never saw it, against a typical single tree (dashed). Slide to change how many trees are averaged<span class="if-fine">, or drag a point to watch every tree refit</span>. Synthetic data.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Thesis -->
+  <section class="section thesis" id="thesis" aria-labelledby="thesis-heading">
+    <div class="wrap section-grid">
+      <h2 id="thesis-heading">Master’s thesis</h2>
+      <div>
+        <div class="titleblock">
+          <div class="tb-title">
+            <p class="thesis-title">Intentionally biased bootstrap aggregated artificial intelligence method for construction management prediction</p>
+            <a class="btn" href="https://open.metu.edu.tr/handle/11511/115584" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Read the thesis on OpenMETU</a>
+          </div>
+          <dl class="tb-meta">
+            <div><dt>Author</dt><dd>Tunahan Çaydar</dd></div>
+            <div><dt>Degree</dt><dd>M.S. in Civil Engineering</dd></div>
+            <div><dt>Institution</dt><dd>Middle East Technical University</dd></div>
+            <div><dt>Year</dt><dd>2025</dd></div>
+          </dl>
+          <div class="cite">
+            <div class="cite-bar">
+              <div class="tabs" role="tablist" aria-label="Citation format">
+                <button class="tab" type="button" role="tab" id="tab-apa" aria-selected="true" aria-controls="panel-apa">APA</button>
+                <button class="tab" type="button" role="tab" id="tab-bib" aria-selected="false" aria-controls="panel-bib" tabindex="-1">BibTeX</button>
+              </div>
+              <button class="btn btn-small" type="button" id="copy-cite"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy citation</button>
+            </div>
+            <div class="cite-body" role="tabpanel" id="panel-apa" aria-labelledby="tab-apa"
+                 data-copy="Çaydar, T. (2025). Intentionally biased bootstrap aggregated artificial intelligence method for construction management prediction [M.S. - Master of Science]. Middle East Technical University. https://open.metu.edu.tr/handle/11511/115584">
+              <p>Çaydar, T. (2025). <i>Intentionally biased bootstrap aggregated artificial intelligence method for construction management prediction</i> [M.S. - Master of Science]. Middle East Technical University. <a href="https://open.metu.edu.tr/handle/11511/115584" target="_blank" rel="noopener">https://open.metu.edu.tr/handle/11511/115584</a></p>
+            </div>
+            <div class="cite-body" role="tabpanel" id="panel-bib" aria-labelledby="tab-bib" hidden>
+<pre>@mastersthesis{caydar2025intentionally,
+  author  = {Çaydar, Tunahan},
+  title   = {Intentionally biased bootstrap aggregated artificial intelligence method for construction management prediction},
+  school  = {Middle East Technical University},
+  address = {Ankara, Turkey},
+  year    = {2025},
+  url     = {https://open.metu.edu.tr/handle/11511/115584}
+}</pre>
+            </div>
+          </div>
+        </div>
+        <p class="status" id="cite-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline: education and experience as a schedule chart -->
+  <section class="section" id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap section-grid timeline-grid">
+      <h2 id="timeline-title">Timeline</h2>
+      <ul class="gantt-legend" aria-hidden="true">
+        <li><span class="key key-edu"></span>Education</li>
+        <li><span class="key key-work"></span>Work</li>
+        <li><span class="key key-ms"></span>Milestone</li>
+      </ul>
+
+      <div class="gantt">
+        <div class="g-head" aria-hidden="true">
+          <div class="g-info">Activity</div>
+          <div class="g-start">Start</div>
+          <div class="g-end">Finish</div>
+          <div class="g-scale"></div>
+        </div>
+
+        <div class="g-group">
+          <div class="g-row g-row--group" id="education">
+            <div class="g-info"><h3>Education</h3></div>
+            <div class="g-track" aria-hidden="true"></div>
+          </div>
+          <ol class="g-list">
+            <li class="g-row" id="edu-bs" data-start="2017-09" data-end="2022-07">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--btu" aria-hidden="true"></span>
+                <h4>B.S. in Civil Engineering</h4>
+                <p class="where">Bursa Technical University, Bursa, Türkiye</p>
+                <ul class="g-notes">
+                  <li>Graduated with high honors</li>
+                  <li>Ranked first in the university among 1,552 students from 27 departments</li>
+                </ul>
+              </div>
+              <span class="g-start">Sep 2017</span>
+              <span class="g-end"><span class="sr-only">to </span>Jul 2022</span>
+              <div class="g-track" aria-hidden="true">
+                <span class="bar"></span>
+                <span class="ms" data-at="2022-07"><span class="ms-label">1st of 1,552</span></span>
+              </div>
+            </li>
+            <li class="g-row" id="edu-bba" data-start="2020-09" data-end="present">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--anadolu" aria-hidden="true"></span>
+                <h4>Bachelor of Business Administration</h4>
+                <p class="where">Anadolu University, Eskişehir, Türkiye</p>
+                <ul class="g-notes">
+                  <li>Studied alongside my civil engineering degrees</li>
+                </ul>
+              </div>
+              <span class="g-start">Sep 2020</span>
+              <span class="g-end"><span class="sr-only">to </span>Present</span>
+              <div class="g-track" aria-hidden="true"><span class="bar"></span></div>
+            </li>
+            <li class="g-row" id="edu-ms" data-start="2023-09" data-end="2025-09">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--metu" aria-hidden="true"></span>
+                <h4>M.S. in Civil Engineering</h4>
+                <p class="where">Middle East Technical University, Ankara, Türkiye</p>
+                <ul class="g-notes">
+                  <li>Construction Engineering and Management Division</li>
+                  <li><a href="#thesis">Master’s thesis</a> completed September 2025</li>
+                </ul>
+              </div>
+              <span class="g-start">Sep 2023</span>
+              <span class="g-end"><span class="sr-only">to </span>Sep 2025</span>
+              <div class="g-track" aria-hidden="true">
+                <span class="bar"></span>
+                <span class="ms" data-at="2025-09"><span class="ms-label">Thesis</span></span>
+              </div>
+            </li>
+            <li class="g-row" id="edu-phd" data-start="2025-09" data-end="present">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--metu" aria-hidden="true"></span>
+                <h4>Ph.D. in Civil Engineering</h4>
+                <p class="where">Middle East Technical University, Ankara, Türkiye</p>
+                <ul class="g-notes">
+                  <li>Construction Engineering and Management Division</li>
+                </ul>
+              </div>
+              <span class="g-start">Sep 2025</span>
+              <span class="g-end"><span class="sr-only">to </span>Present</span>
+              <div class="g-track" aria-hidden="true"><span class="bar"></span></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="g-group">
+          <div class="g-row g-row--group" id="experience">
+            <div class="g-info"><h3>Experience</h3></div>
+            <div class="g-track" aria-hidden="true"></div>
+          </div>
+          <ol class="g-list">
+            <li class="g-row" id="exp-ayilmazlar" data-kind="work" data-start="2021-08" data-end="2021-08">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--site" aria-hidden="true"><svg viewBox="2 3 28 28"><path d="M2.5 30H29.5"/><path d="M6.5 30V8M9.5 30V8"/><path class="thin" d="M6.5 27.5 9.5 24 6.5 20.5 9.5 17 6.5 13.5 9.5 10"/><path d="M3 8H29"/><path class="thin" d="M3 8 8 3.5 23 8M8 3.5V8"/><path class="thin" d="M23.5 8V14.5"/><path d="M21.5 14.5H25.5V17.5H21.5Z"/><path d="M15 30V21H28.5V30M15 25.5H28.5M21.75 21V30"/></svg></span>
+                <h4>Civil Engineering Intern</h4>
+                <p class="where"><span lang="tr">A-Yılmazlar İnşaat Tekstil San. Tic. Ltd. Şti.</span>, Manisa, Türkiye</p>
+              </div>
+              <span class="g-start">Aug 2021</span>
+              <span class="g-end"><span class="sr-only">to </span>Aug 2021</span>
+              <div class="g-track" aria-hidden="true"><span class="bar"></span></div>
+            </li>
+            <li class="g-row" id="exp-fgs" data-kind="work" data-start="2021-10" data-end="2022-01">
+              <div class="g-info has-logo">
+                <span class="org-logo org-logo--site" aria-hidden="true"><svg viewBox="2 3 28 28"><path d="M2.5 30H29.5"/><path d="M6.5 30V8M9.5 30V8"/><path class="thin" d="M6.5 27.5 9.5 24 6.5 20.5 9.5 17 6.5 13.5 9.5 10"/><path d="M3 8H29"/><path class="thin" d="M3 8 8 3.5 23 8M8 3.5V8"/><path class="thin" d="M23.5 8V14.5"/><path d="M21.5 14.5H25.5V17.5H21.5Z"/><path d="M15 30V21H28.5V30M15 25.5H28.5M21.75 21V30"/></svg></span>
+                <h4>Civil Engineering Intern</h4>
+                <p class="where"><span lang="tr">FGS Müş. Müh. İnş. Gay. Değ. Ltd. Şti.</span>, Bursa, Türkiye</p>
+              </div>
+              <span class="g-start">Oct 2021</span>
+              <span class="g-end"><span class="sr-only">to </span>Jan 2022</span>
+              <div class="g-track" aria-hidden="true"><span class="bar"></span></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="wrap section-grid">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <svg class="skill-fig" viewBox="3 2 43 27" style="--w:43;--h:27" aria-hidden="true">
+            <path d="M3 2V29H46"/>
+            <g class="fill"><circle cx="10" cy="21" r="2"/><circle cx="16" cy="23" r="2"/><circle cx="21" cy="16" r="2"/><circle cx="28" cy="15" r="2"/><circle cx="33" cy="9" r="2"/><circle cx="40" cy="10" r="2"/></g>
+            <path class="trend" d="M8 24.5 44 5.5"/>
+          </svg>
+          <h3>Programming and data analysis</h3>
+          <ul><li>Python</li><li>MATLAB</li></ul>
+        </div>
+        <div>
+          <svg class="skill-fig" viewBox="3 3 42 26" style="--w:42;--h:26" aria-hidden="true">
+            <g class="fill"><rect x="3" y="3" width="17" height="5"/><rect x="14" y="13.5" width="15" height="5"/><rect x="25" y="24" width="20" height="5"/></g>
+            <path d="M20 5.5H23V13.5M29 16H32V24" stroke-width="1.2"/>
+          </svg>
+          <h3>Planning and 4D scheduling</h3>
+          <ul><li>Primavera P6</li><li>SYNCHRO 4D Pro</li></ul>
+        </div>
+        <div>
+          <svg class="skill-fig" viewBox="7 2 34 28" style="--w:34;--h:28" aria-hidden="true">
+            <path d="M24 2 41 10.5 24 19 7 10.5Z"/>
+            <path d="M7 10.5V21.5L24 30 41 21.5V10.5M24 19V30"/>
+            <path class="thin" d="M7 14.2 24 22.7 41 14.2M7 17.9 24 26.4 41 17.9"/>
+          </svg>
+          <h3>BIM and drafting</h3>
+          <ul><li>Revit</li><li>Navisworks</li><li>AutoCAD</li><li>Allplan</li></ul>
+        </div>
+        <div>
+          <svg class="skill-fig" viewBox="1 9 46 20" style="--w:46;--h:20" aria-hidden="true">
+            <path d="M4 23H44M10.5 9H37.5"/>
+            <path d="M4 23 10.5 9 17.25 23 24 9 30.75 23 37.5 9 44 23" stroke-width="1.3"/>
+            <path d="M4 23 1 29H7Z M44 23 41 29H47Z" stroke-width="1.3"/>
+          </svg>
+          <h3>Structural analysis</h3>
+          <ul><li>SAP2000</li><li>Sta4Cad</li></ul>
+        </div>
+        <div>
+          <svg class="skill-fig" viewBox="10 2 27 28" style="--w:27;--h:28" aria-hidden="true">
+            <path d="M10 2H29L37 10V30H10Z"/>
+            <path d="M29 2V10H37"/>
+            <path class="thin" d="M15 15H32M15 19.5H32M15 24H26"/>
+          </svg>
+          <h3>Office tools</h3>
+          <ul><li>Microsoft Office</li></ul>
+        </div>
+        <div>
+          <svg class="skill-fig" viewBox="2 2 44 28" style="--w:44;--h:28" aria-hidden="true">
+            <path d="M6 2H26A4 4 0 0 1 30 6V14A4 4 0 0 1 26 18H12L7 23V18H6A4 4 0 0 1 2 14V6A4 4 0 0 1 6 2Z"/>
+            <path class="cover" d="M24 9H42A4 4 0 0 1 46 13V21A4 4 0 0 1 42 25H41V30L36 25H24A4 4 0 0 1 20 21V13A4 4 0 0 1 24 9Z"/>
+            <text x="11" y="13.2" text-anchor="middle">TR</text>
+            <text x="33" y="20.2" text-anchor="middle">EN</text>
+          </svg>
+          <h3>Languages</h3>
+          <ul><li>Turkish (native)</li><li>English</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact and reference -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap section-grid">
+      <h2 id="contact-title">Contact</h2>
+      <div>
+        <p class="contact-lead">The quickest way to reach me is by email.</p>
+        <a class="big-email" href="mailto:tunahan.caydar@gmail.com">tunahan.caydar@gmail.com</a>
+        <p class="contact-note">Based in Ankara, Türkiye.</p>
+        <ul class="links links--start" aria-label="CV download and profiles">
+          <li><a class="btn btn-primary" href="Tunahan_Caydar_CV.pdf" download="Tunahan_Caydar_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV (PDF)</a></li>
+          <li><a class="text-link" href="https://orcid.org/0009-0008-8614-0931" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-id"/></svg><span>ORCID</span></a></li>
+          <li><a class="text-link" href="https://scholar.google.com/citations?user=U33BtdUAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg><span>Google Scholar</span></a></li>
+          <li><a class="text-link" href="https://www.linkedin.com/in/tunahancaydar/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span>LinkedIn</span></a></li>
+        </ul>
+        <div class="ref" id="references">
+          <h3>Reference</h3>
+          <p class="ref-name">Prof. Dr. Rıfat Sönmez</p>
+          <p>Department of Civil Engineering, Middle East Technical University</p>
+          <p><a href="mailto:rsonmez@metu.edu.tr">rsonmez@metu.edu.tr</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© <span data-year>2026</span> Tunahan Çaydar</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+  var now = new Date();
+  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var themeListeners = [];
+
+  function listen(mq, fn) {
+    if (mq.addEventListener) mq.addEventListener('change', fn);
+    else if (mq.addListener) mq.addListener(fn);
+  }
+
+  /* ---------- Theme toggle ---------- */
+  var toggle = document.querySelector('.theme-toggle');
+  function currentTheme() {
+    var t = root.getAttribute('data-theme');
+    return t ? t : (darkQuery.matches ? 'dark' : 'light');
+  }
+  function updateToggleLabel() {
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    toggle.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+    toggle.title = 'Switch to ' + next + ' theme';
+  }
+  function themeChanged() {
+    updateToggleLabel();
+    themeListeners.forEach(function (fn) { fn(); });
+  }
+  var fadeTimer, iconTurn = 0;
+  var toggleIcon = toggle.querySelector('.icon');
+  toggle.addEventListener('click', function () {
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    iconTurn += 180;
+    toggleIcon.style.transform = 'rotate(' + iconTurn + 'deg)';
+    if (!reduceMotion.matches) {
+      root.classList.add('theme-fade');
+      clearTimeout(fadeTimer);
+      fadeTimer = setTimeout(function () { root.classList.remove('theme-fade'); }, 500);
+    }
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    themeChanged();
+  });
+  listen(darkQuery, themeChanged);
+  updateToggleLabel();
+
+  /* ---------- Fit the name to the page width ---------- */
+  var nameEl = document.querySelector('.name');
+  var nameLine = nameEl ? nameEl.querySelector('.name-line') : null;
+  function fitName() {
+    if (!nameLine) return;
+    var box = nameEl.clientWidth;
+    if (!box) return;
+    var stacked = box < 560;
+    nameEl.classList.toggle('is-stacked', stacked);
+    nameEl.style.fontSize = '100px';
+    var w = 0;
+    if (stacked) {
+      Array.prototype.forEach.call(nameLine.children, function (s) {
+        w = Math.max(w, s.getBoundingClientRect().width);
+      });
+    } else {
+      w = nameLine.getBoundingClientRect().width;
+    }
+    if (w > 0) nameEl.style.fontSize = Math.min(100 * box / w * 0.995, 230).toFixed(2) + 'px';
+  }
+  fitName();
+  var fitQueued = false;
+  window.addEventListener('resize', function () {
+    if (fitQueued) return;
+    fitQueued = true;
+    requestAnimationFrame(function () { fitQueued = false; fitName(); });
+  });
+
+  /* ---------- Show the name in the bar once the big one scrolls away ---------- */
+  var siteNav = document.querySelector('.site-nav');
+  if (nameEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      siteNav.classList.toggle('is-scrolled', !entries[0].isIntersecting);
+    }, { rootMargin: '-64px 0px 0px 0px' }).observe(nameEl);
+  } else {
+    siteNav.classList.add('is-scrolled');
+  }
+
+  /* ---------- Current section in the navigation ---------- */
+  var navList = document.querySelector('.nav-links');
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var currentId = null;
+  function setCurrent(id) {
+    if (id === currentId) return;
+    currentId = id;
+    if (id === 'top') navList.scrollLeft = 0;
+    navLinks.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + id) {
+        a.setAttribute('aria-current', 'location');
+        var r = a.getBoundingClientRect(), lr = navList.getBoundingClientRect();
+        if (r.left < lr.left || r.right > lr.right) navList.scrollLeft += r.left - lr.left - 16;
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    // Track every section's state, so leaving one is handled as well as entering one
+    var sectionIds = ['top'].concat(navLinks.map(function (a) { return a.getAttribute('href').slice(1); }));
+    var inBand = {};
+    function updateCurrent() {
+      // At the very top nothing is marked; the last section can be too short to reach
+      // the middle of the screen, so being scrolled to the very bottom counts as being in it
+      var doc = document.documentElement;
+      if (window.pageYOffset <= 2) { setCurrent('top'); return; }
+      if (window.innerHeight + window.pageYOffset >= doc.scrollHeight - 2) {
+        setCurrent(sectionIds[sectionIds.length - 1]);
+        return;
+      }
+      for (var n = 0; n < sectionIds.length; n++) {
+        if (inBand[sectionIds[n]]) { setCurrent(sectionIds[n]); return; }
+      }
+    }
+    var sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { inBand[e.target.id] = e.isIntersecting; });
+      updateCurrent();
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sectionIds.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) sectionObserver.observe(el);
+    });
+    var navQueued = false;
+    window.addEventListener('scroll', function () {
+      if (navQueued) return;
+      navQueued = true;
+      requestAnimationFrame(function () { navQueued = false; updateCurrent(); });
+    }, { passive: true });
+  }
+
+  /* ---------- Timeline chart ---------- */
+  var gantt = document.querySelector('.gantt');
+  if (gantt) (function () {
+    var startYear = 2017;
+    var endYear = Math.max(2028, now.getFullYear() + 2);
+    var span = (endYear - startYear) * 12;
+
+    function month(s) {
+      if (s === 'present') {
+        var days = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+        return (now.getFullYear() - startYear) * 12 + now.getMonth() + (now.getDate() - 1) / days;
+      }
+      var p = s.split('-');
+      return (parseInt(p[0], 10) - startYear) * 12 + parseInt(p[1], 10) - 1;
+    }
+    function pct(v) { return (Math.max(0, Math.min(span, v)) / span * 100).toFixed(3) + '%'; }
+
+    var today = month('present');
+    gantt.style.setProperty('--years', endYear - startYear);
+    gantt.style.setProperty('--today', pct(today));
+
+    var scale = gantt.querySelector('.g-scale');
+    for (var y = startYear; y < endYear; y++) {
+      var el = document.createElement('span');
+      el.className = 'g-year';
+      el.style.left = pct((y - startYear) * 12);
+      el.style.width = pct(12);
+      el.innerHTML = '<span class="y-full">' + y + '</span><span class="y-short">\u2019' + String(y).slice(2) + '</span>';
+      scale.appendChild(el);
+    }
+    var flag = document.createElement('span');
+    flag.className = 'g-now';
+    flag.textContent = 'Today';
+    scale.appendChild(flag);
+
+    var rows = [];
+    gantt.querySelectorAll('.g-row[data-start]').forEach(function (row) {
+      var s = month(row.getAttribute('data-start'));
+      var endAttr = row.getAttribute('data-end');
+      var ongoing = endAttr === 'present';
+      var e = ongoing ? today : month(endAttr) + 1;
+      var bar = row.querySelector('.bar');
+      if (bar) bar.style.left = pct(s);
+      var marks = [];
+      row.querySelectorAll('.ms[data-at]').forEach(function (m) {
+        var at = month(m.getAttribute('data-at')) + 1;
+        m.style.left = pct(at);
+        marks.push({ el: m, at: at });
+      });
+      rows.push({ bar: bar, s: s, e: e, ongoing: ongoing, marks: marks });
+    });
+
+    // Draw the chart as it stands at month m: bars up to m, the today line at m
+    function render(m) {
+      var done = m >= today;
+      gantt.style.setProperty('--today', pct(m));
+      flag.textContent = done ? 'Today' : String(startYear + Math.min(Math.floor(m / 12), now.getFullYear() - startYear));
+      rows.forEach(function (r) {
+        if (r.bar) {
+          var w = Math.min(r.e, m) - r.s;
+          r.bar.style.visibility = w > 0 ? '' : 'hidden';
+          r.bar.style.width = pct(Math.max(w, 0));
+          r.bar.classList.toggle('is-ongoing', done && r.ongoing);
+        }
+        r.marks.forEach(function (k) { k.el.classList.toggle('is-waiting', m < k.at); });
+      });
+    }
+
+    // Play the schedule once, from 2017 to today, when the chart comes into view
+    if (reduceMotion.matches || !('IntersectionObserver' in window)) {
+      render(today);
+    } else {
+      var played = false, frame = 0;
+      var finish = function () { played = true; cancelAnimationFrame(frame); render(today); };
+      render(0);
+      var play = function () {
+        var t0 = null, D = 2400;
+        var step = function (t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min(1, (t - t0) / D);
+          var eased = 0.5 - Math.cos(Math.PI * p) / 2;
+          render(today * eased);
+          if (p < 1) frame = requestAnimationFrame(step); else played = true;
+        };
+        frame = requestAnimationFrame(step);
+      };
+      var ganttObserver = new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting || played) return;
+        ganttObserver.disconnect();
+        play();
+      }, { rootMargin: '0px 0px -30% 0px' });
+      ganttObserver.observe(gantt);
+      listen(reduceMotion, function () { if (reduceMotion.matches) { ganttObserver.disconnect(); finish(); } });
+      window.addEventListener('beforeprint', finish);
+    }
+  })();
+
+  /* ---------- Drawings that plot in when they come into view ----------
+     The Research step drawings */
+  function revealOnView(el) {
+    if (!el || reduceMotion.matches || !('IntersectionObserver' in window)) return;
+    el.classList.add('is-waiting');
+    var observer = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      observer.disconnect();
+      el.classList.remove('is-waiting');
+    }, { rootMargin: '0px 0px -25% 0px' });
+    observer.observe(el);
+    window.addEventListener('beforeprint', function () { el.classList.remove('is-waiting'); });
+  }
+  revealOnView(document.querySelector('.steps'));
+
+  /* ---------- Arriving at the thesis: a ring on its title block ---------- */
+  var titleblock = document.querySelector('.titleblock');
+  var arriveTimer;
+  function arriveAtThesis() {
+    if (!titleblock) return;
+    titleblock.classList.remove('is-arriving');
+    void titleblock.offsetWidth;            // restart the animation if it is already showing
+    titleblock.classList.add('is-arriving');
+    clearTimeout(arriveTimer);
+    arriveTimer = setTimeout(function () { titleblock.classList.remove('is-arriving'); }, 2900);
+  }
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a[href="#thesis"]')) arriveAtThesis();
+  });
+  if (location.hash === '#thesis') arriveAtThesis();
+
+  /* ---------- Citation tabs and copy ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.cite [role="tab"]'));
+  function selectTab(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        selectTab(next);
+        next.focus();
+      }
+    });
+  });
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) { resolve(); } else { reject(); }
+      } catch (err) { reject(err); }
+    });
+  }
+
+  var statusEl = document.getElementById('cite-status');
+  var statusTimer;
+  var copyBtn = document.getElementById('copy-cite');
+  var copyLabel = copyBtn.innerHTML, copiedTimer;
+  copyBtn.addEventListener('click', function () {
+    var active = tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0];
+    var panel = document.getElementById(active.getAttribute('aria-controls'));
+    var text = panel.getAttribute('data-copy') || panel.textContent.trim();
+    clearTimeout(statusTimer);
+    clearTimeout(copiedTimer);
+    copyText(text).then(function () {
+      // The button shows the confirmation; the status line still announces it to screen readers
+      statusEl.classList.add('sr-only');
+      statusEl.textContent = active.textContent + ' citation copied.';
+      statusTimer = setTimeout(function () { statusEl.textContent = ''; }, 4000);
+      copyBtn.style.minWidth = copyBtn.offsetWidth + 'px';
+      copyBtn.innerHTML = '<svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M5 12.5 10 17.5 19 7"/></svg>Copied';
+      copiedTimer = setTimeout(function () {
+        copyBtn.innerHTML = copyLabel;
+        copyBtn.style.minWidth = '';
+      }, 1800);
+    }, function () {
+      statusEl.classList.remove('sr-only');
+      statusEl.textContent = 'Couldn\u2019t copy automatically. Select the citation and copy it with Ctrl+C or \u2318C.';
+    });
+  });
+
+  /* ---------- Footer year ---------- */
+  document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = now.getFullYear(); });
+
+  /* ---------- Live bagging plot ----------
+     40 regression trees (depth 4), each fit to a bootstrap resample
+     of the same synthetic points. Each tree is a staircase; their
+     running average becomes a smoother curve. The slider sets how
+     many trees go into the average. The small chart above it is
+     out-of-bag error: every point is predicted only by trees whose
+     resample left it out, compared with a typical single tree.
+     With a mouse or pen, points can be dragged up or down and every
+     tree refits to its own resample of the moved data. */
+  var canvas = document.getElementById('bag-canvas');
+  if (canvas && canvas.getContext) (function () {
+    var ctx = canvas.getContext('2d');
+    var spark = document.getElementById('bag-spark');
+    var sctx = spark.getContext('2d');
+    var range = document.getElementById('bag-trees');
+    var out = document.getElementById('bag-count');
+    var errOut = document.getElementById('bag-err');
+    var runBtn = document.getElementById('bag-run');
+    var resetBtn = document.getElementById('bag-reset');
+    var N = 52, T = 40, G = 320, DEPTH = 4, MIN_LEAF = 2, STEP_MS = 240;
+    var PAD_X = 8, PAD_Y = 22, HIT = 14;
+
+    function mulberry32(a) {
+      return function () {
+        a |= 0; a = (a + 0x6D2B79F5) | 0;
+        var t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    var rand = mulberry32(20250901);
+    function gauss() {
+      var u = 1 - rand(), v = rand();
+      return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+    }
+    function truth(x) { return 0.5 + 0.27 * Math.sin(8.4 * x - 0.7) + 0.12 * (x - 0.5); }
+
+    var X = [], Y0 = [], i, j;
+    for (i = 0; i < N; i++) {
+      X.push((i + 0.15 + 0.7 * rand()) / N);
+      Y0.push(truth(X[i]) + 0.075 * gauss());
+    }
+    var Y = Y0.slice();
+    var yMin = Math.min.apply(null, Y0), yMax = Math.max.apply(null, Y0);
+    var yPad = (yMax - yMin) * 0.12;
+    yMin -= yPad; yMax += yPad;
+    var GX = [];
+    for (j = 0; j < G; j++) GX.push(j / (G - 1));
+
+    function fit(px, py, depth) {
+      var n = px.length, tot = 0, tot2 = 0, k;
+      for (k = 0; k < n; k++) { tot += py[k]; tot2 += py[k] * py[k]; }
+      var mean = tot / n;
+      if (depth === 0 || n < 2 * MIN_LEAF) return { v: mean };
+      var best = -1, bestErr = tot2 - tot * tot / n - 1e-12, s = 0, s2 = 0;
+      for (k = 1; k < n; k++) {
+        s += py[k - 1]; s2 += py[k - 1] * py[k - 1];
+        if (k < MIN_LEAF || n - k < MIN_LEAF || px[k] === px[k - 1]) continue;
+        var err = (s2 - s * s / k) + ((tot2 - s2) - (tot - s) * (tot - s) / (n - k));
+        if (err < bestErr) { bestErr = err; best = k; }
+      }
+      if (best < 0) return { v: mean };
+      return {
+        t: (px[best - 1] + px[best]) / 2,
+        l: fit(px.slice(0, best), py.slice(0, best), depth - 1),
+        r: fit(px.slice(best), py.slice(best), depth - 1)
+      };
+    }
+    function predict(node, x) {
+      while (node.t !== undefined) node = x < node.t ? node.l : node.r;
+      return node.v;
+    }
+
+    var trees = [], errs = [], base = 1;
+    var shown = 0, highlight = false, animating = false, timer = null;
+    var visible = !('IntersectionObserver' in window);
+    var hoverI = -1, dragI = -1;
+
+    // Draw new bootstrap resamples: which points each tree gets to see
+    function grow() {
+      trees = [];
+      for (var t = 0; t < T; t++) {
+        var counts = new Uint8Array(N), picks = [];
+        for (var a = 0; a < N; a++) {
+          var p = Math.floor(rand() * N);
+          counts[p]++;
+          picks.push(p);
+        }
+        picks.sort(function (m, n) { return X[m] - X[n]; });
+        trees.push({ counts: counts, picks: picks, preds: new Float64Array(G), atX: new Float64Array(N) });
+      }
+      refit();
+    }
+
+    // Fit every tree to its resample of the current points, then score out-of-bag error
+    function refit() {
+      var t, a, tr;
+      for (t = 0; t < T; t++) {
+        tr = trees[t];
+        var tree = fit(
+          tr.picks.map(function (q) { return X[q]; }),
+          tr.picks.map(function (q) { return Y[q]; }),
+          DEPTH
+        );
+        for (a = 0; a < G; a++) tr.preds[a] = predict(tree, GX[a]);
+        for (a = 0; a < N; a++) tr.atX[a] = predict(tree, X[a]);
+      }
+      var sum = new Float64Array(N), cnt = new Uint16Array(N), single = 0, singles = 0;
+      errs = [];
+      for (t = 0; t < T; t++) {
+        tr = trees[t];
+        var se = 0, n = 0, e = 0, m = 0;
+        for (a = 0; a < N; a++) {
+          if (tr.counts[a]) continue;
+          var d = tr.atX[a] - Y[a];
+          se += d * d; n++;
+          sum[a] += tr.atX[a]; cnt[a]++;
+        }
+        if (n) { single += Math.sqrt(se / n); singles++; }
+        for (a = 0; a < N; a++) {
+          if (!cnt[a]) continue;
+          var dd = sum[a] / cnt[a] - Y[a];
+          e += dd * dd; m++;
+        }
+        errs.push(m ? Math.sqrt(e / m) : NaN);
+      }
+      base = singles ? single / singles : 1;
+    }
+
+    var col = {};
+    function readColors() {
+      var cs = getComputedStyle(root);
+      ['paper', 'ink', 'muted', 'faint', 'markup'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); });
+    }
+
+    var W = 0, H = 0, SW = 0, SH = 0, dpr = 1;
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var r = canvas.getBoundingClientRect();
+      W = r.width; H = r.height;
+      canvas.width = Math.max(1, Math.round(W * dpr));
+      canvas.height = Math.max(1, Math.round(H * dpr));
+      var s = spark.getBoundingClientRect();
+      SW = s.width; SH = s.height;
+      spark.width = Math.max(1, Math.round(SW * dpr));
+      spark.height = Math.max(1, Math.round(SH * dpr));
+      draw();
+      drawSpark();
+    }
+
+    function sx(x) { return PAD_X + x * (W - 2 * PAD_X); }
+    function sy(y) { return PAD_Y + (1 - (y - yMin) / (yMax - yMin)) * (H - 2 * PAD_Y); }
+    function fromScreenY(py) {
+      var v = yMin + (1 - (py - PAD_Y) / (H - 2 * PAD_Y)) * (yMax - yMin);
+      return Math.max(yMin, Math.min(yMax, v));
+    }
+
+    function draw() {
+      if (!W || !H) return;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      var fontSize = W < 520 ? 14 : 16;
+      function steps(p) {
+        ctx.beginPath();
+        ctx.moveTo(sx(GX[0]), sy(p[0]));
+        for (var q = 1; q < G; q++) {
+          if (p[q] !== p[q - 1]) {
+            var xx = sx(GX[q]);
+            ctx.lineTo(xx, sy(p[q - 1]));
+            ctx.lineTo(xx, sy(p[q]));
+          }
+        }
+        ctx.lineTo(sx(GX[G - 1]), sy(p[G - 1]));
+        ctx.stroke();
+      }
+      function label(text, x, y, color, align) {
+        y = Math.max(fontSize * 0.7, Math.min(H - fontSize * 0.7, y));
+        ctx.font = '600 ' + fontSize + 'px "Barlow Condensed", "Arial Narrow", sans-serif';
+        ctx.textAlign = align;
+        ctx.textBaseline = 'middle';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 5;
+        ctx.strokeStyle = col.paper;
+        ctx.strokeText(text, x, y);
+        ctx.fillStyle = color;
+        ctx.fillText(text, x, y);
+      }
+
+      // Drawing-sheet grid
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = col.faint;
+      ctx.beginPath();
+      var cols = Math.max(6, Math.round(W / 72));
+      for (var g = 1; g < cols; g++) {
+        var gx = Math.round(sx(g / cols)) + 0.5;
+        ctx.moveTo(gx, 0); ctx.lineTo(gx, H);
+      }
+      for (g = 1; g < 4; g++) {
+        var gy = Math.round(H * g / 4) + 0.5;
+        ctx.moveTo(0, gy); ctx.lineTo(W, gy);
+      }
+      ctx.stroke();
+
+      var k = shown, t;
+      var hl = highlight && k > 0 ? trees[k - 1] : null;
+      ctx.lineJoin = 'miter';
+      ctx.lineCap = 'butt';
+      ctx.strokeStyle = col.ink;
+
+      // Trees in the average, faint
+      ctx.lineWidth = 1;
+      ctx.globalAlpha = 0.2;
+      for (t = 0; t < (hl ? k - 1 : k); t++) steps(trees[t].preds);
+
+      // The highlighted tree, stronger
+      if (hl) {
+        ctx.lineWidth = 1.6;
+        ctx.globalAlpha = 0.9;
+        steps(hl.preds);
+      }
+      ctx.globalAlpha = 1;
+
+      // Points: filled = in the highlighted tree's resample (larger when drawn more than once), hollow = out of bag
+      var cur = hl ? hl.counts : null;
+      for (i = 0; i < N; i++) {
+        var px = sx(X[i]), py = sy(Y[i]);
+        ctx.beginPath();
+        if (cur && cur[i] === 0) {
+          ctx.arc(px, py, 3.2, 0, 2 * Math.PI);
+          ctx.fillStyle = col.paper; ctx.fill();
+          ctx.lineWidth = 1.25; ctx.strokeStyle = col.ink; ctx.stroke();
+        } else {
+          var r = cur ? Math.min(2.5 + 1.3 * (cur[i] - 1), 6.5) : 2.5;
+          ctx.arc(px, py, r, 0, 2 * Math.PI);
+          ctx.fillStyle = col.ink; ctx.fill();
+        }
+      }
+
+      // Running average of the trees so far
+      var endY = null, startY = null;
+      if (k > 1) {
+        var avg = new Float64Array(G);
+        for (t = 0; t < k; t++) {
+          var pr = trees[t].preds;
+          for (j = 0; j < G; j++) avg[j] += pr[j];
+        }
+        ctx.beginPath();
+        for (j = 0; j < G; j++) {
+          var ax = sx(GX[j]), ay = sy(avg[j] / k);
+          if (j) ctx.lineTo(ax, ay); else ctx.moveTo(ax, ay);
+        }
+        ctx.lineWidth = 3;
+        ctx.lineJoin = 'round';
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = col.markup;
+        ctx.stroke();
+        endY = sy(avg[G - 1] / k);
+        startY = sy(avg[0] / k);
+      }
+
+      // The point under the pointer, or being dragged
+      var ring = dragI >= 0 ? dragI : hoverI;
+      if (ring >= 0) {
+        ctx.beginPath();
+        ctx.arc(sx(X[ring]), sy(Y[ring]), 8, 0, 2 * Math.PI);
+        ctx.lineWidth = 1.75;
+        ctx.strokeStyle = col.markup;
+        ctx.stroke();
+      }
+
+      // Direct labels, each placed on the side away from the other line
+      if (hl) {
+        var ty = sy(hl.preds[0]);
+        var below = startY !== null && ty > startY;
+        label('Tree ' + k, PAD_X + 2, below ? ty + fontSize : ty - fontSize, col.ink, 'left');
+      }
+      if (endY !== null) {
+        var under = hl && endY > sy(hl.preds[G - 1]);
+        label('Average of ' + k + ' trees', W - PAD_X - 2, under ? endY + fontSize : endY - fontSize, col.markup, 'right');
+      }
+    }
+
+    // Error per number of trees. Same x scale as the slider below it, so the
+    // dot sits right above the slider's handle.
+    function thumbWidth() { return 0.8 * (parseFloat(getComputedStyle(root).fontSize) || 16); }
+    function drawSpark() {
+      if (!SW || !SH || !errs.length) return;
+      sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      sctx.clearRect(0, 0, SW, SH);
+      var lo = base, hi = base, q;
+      for (q = 0; q < T; q++) {
+        if (!isFinite(errs[q])) continue;
+        lo = Math.min(lo, errs[q]); hi = Math.max(hi, errs[q]);
+      }
+      // A single noisy tree can sit far above the rest; cap the range so the trend stays readable
+      hi = Math.min(hi, base * 1.18);
+      var pad = (hi - lo) * 0.14 || base * 0.1;
+      lo -= pad; hi += pad;
+      sctx.save();
+      sctx.beginPath(); sctx.rect(0, 0, SW, SH); sctx.clip();
+      var th = thumbWidth(), x0 = th / 2, x1 = SW - th / 2;
+      function ex(k) { return x0 + (k - 1) / (T - 1) * (x1 - x0); }
+      function ey(v) { return 3 + (1 - (v - lo) / (hi - lo)) * (SH - 6); }
+      function path(k) {
+        sctx.beginPath();
+        var started = false;
+        for (var a = 1; a <= k; a++) {
+          var v = errs[a - 1];
+          if (!isFinite(v)) continue;
+          if (started) sctx.lineTo(ex(a), ey(v));
+          else { sctx.moveTo(ex(a), ey(v)); started = true; }
+        }
+      }
+
+      // A typical single tree, for reference
+      var by = Math.round(ey(base)) + 0.5;
+      sctx.setLineDash([3, 3]);
+      sctx.lineWidth = 1;
+      sctx.strokeStyle = col.muted;
+      sctx.beginPath(); sctx.moveTo(x0, by); sctx.lineTo(x1, by); sctx.stroke();
+      sctx.setLineDash([]);
+
+      // The whole run, faint; the part up to the current count, in the markup colour
+      sctx.lineJoin = 'round';
+      sctx.lineCap = 'round';
+      path(T);
+      sctx.globalAlpha = 0.3; sctx.lineWidth = 1.25; sctx.strokeStyle = col.ink; sctx.stroke();
+      sctx.globalAlpha = 1;
+      if (shown >= 1) {
+        path(shown);
+        sctx.lineWidth = 2; sctx.strokeStyle = col.markup; sctx.stroke();
+        var v = errs[shown - 1];
+        if (isFinite(v)) {
+          sctx.beginPath();
+          sctx.arc(ex(shown), ey(v), 3.25, 0, 2 * Math.PI);
+          sctx.fillStyle = col.markup; sctx.fill();
+        }
+      }
+      sctx.restore();
+    }
+
+    function sync() {
+      range.value = String(Math.max(1, shown));
+      out.textContent = shown + ' of ' + T;
+      range.setAttribute('aria-valuetext', shown + (shown === 1 ? ' tree' : ' trees'));
+      var e = shown > 0 ? errs[shown - 1] : NaN;
+      if (!isFinite(e)) {
+        errOut.textContent = '\u2013';
+      } else {
+        var rel = Math.round((e / base - 1) * 100);
+        errOut.textContent = rel === 0 ? '0%' : (rel < 0 ? '\u2212' : '+') + Math.abs(rel) + '%';
+      }
+      drawSpark();
+    }
+    function setShown(k, hl) {
+      shown = k;
+      highlight = hl;
+      draw();
+      sync();
+    }
+    function stop() { clearTimeout(timer); timer = null; }
+    function schedule() {
+      if (timer || !animating || !visible || document.hidden) return;
+      timer = setTimeout(tick, shown === 0 ? 500 : STEP_MS);
+    }
+    function tick() {
+      timer = null;
+      if (!animating) return;
+      if (shown + 1 >= T) {
+        animating = false;
+        setShown(T, false);
+      } else {
+        setShown(shown + 1, true);
+        schedule();
+      }
+    }
+    function run() {
+      stop();
+      grow();
+      if (reduceMotion.matches) {
+        animating = false;
+        setShown(T, false);
+        return;
+      }
+      animating = true;
+      setShown(0, false);
+      schedule();
+    }
+
+    /* Dragging points (mouse and pen; touch keeps scrolling the page) */
+    function pointAt(e) {
+      var r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+      var best = -1, bestD = HIT * HIT;
+      for (var q = 0; q < N; q++) {
+        var dx = sx(X[q]) - mx, dy = sy(Y[q]) - my, d = dx * dx + dy * dy;
+        if (d <= bestD) { bestD = d; best = q; }
+      }
+      return best;
+    }
+    var dragFrame = 0, dragY = 0;
+    canvas.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch' || e.button !== 0) return;
+      var q = pointAt(e);
+      if (q < 0) return;
+      e.preventDefault();
+      stopGlide();
+      dragI = q;
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+      if (animating) { animating = false; stop(); shown = T; highlight = false; }
+      canvas.style.cursor = 'ns-resize';
+      draw();
+      sync();
+    });
+    canvas.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      if (dragI >= 0) {
+        dragY = e.clientY - canvas.getBoundingClientRect().top;
+        if (!dragFrame) dragFrame = requestAnimationFrame(function () {
+          dragFrame = 0;
+          if (dragI < 0) return;
+          Y[dragI] = fromScreenY(dragY);
+          refit();
+          draw();
+          sync();
+          resetBtn.hidden = false;
+        });
+        return;
+      }
+      var q = pointAt(e);
+      if (q !== hoverI) {
+        hoverI = q;
+        canvas.style.cursor = q >= 0 ? 'ns-resize' : '';
+        draw();
+      }
+    });
+    function endDrag(e) {
+      if (dragI < 0) return;
+      dragI = -1;
+      try { canvas.releasePointerCapture(e.pointerId); } catch (err) {}
+      hoverI = pointAt(e);
+      canvas.style.cursor = hoverI >= 0 ? 'ns-resize' : '';
+      draw();
+    }
+    canvas.addEventListener('pointerup', endDrag);
+    canvas.addEventListener('pointercancel', endDrag);
+    canvas.addEventListener('pointerleave', function () {
+      if (dragI < 0 && hoverI >= 0) { hoverI = -1; canvas.style.cursor = ''; draw(); }
+    });
+    // Reset: the moved points glide back while every tree refits along the way
+    var glideFrame = 0;
+    function stopGlide() { cancelAnimationFrame(glideFrame); glideFrame = 0; }
+    resetBtn.addEventListener('click', function () {
+      resetBtn.hidden = true;
+      runBtn.focus();
+      stopGlide();
+      if (reduceMotion.matches) {
+        Y = Y0.slice(); refit(); draw(); sync();
+        return;
+      }
+      var from = Y.slice(), t0 = null, D = 650;
+      var step = function (t) {
+        if (t0 === null) t0 = t;
+        var p = Math.min(1, (t - t0) / D);
+        var e = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+        for (var q = 0; q < N; q++) Y[q] = from[q] + (Y0[q] - from[q]) * e;
+        refit(); draw(); sync();
+        glideFrame = p < 1 ? requestAnimationFrame(step) : 0;
+      };
+      glideFrame = requestAnimationFrame(step);
+    });
+
+    readColors();
+    themeListeners.push(function () { readColors(); draw(); drawSpark(); });
+    listen(reduceMotion, function () {
+      if (reduceMotion.matches && animating) { animating = false; stop(); setShown(T, false); }
+    });
+    range.addEventListener('input', function () {
+      animating = false;
+      stop();
+      setShown(parseInt(range.value, 10), true);
+    });
+    runBtn.addEventListener('click', run);
+
+    listen(window.matchMedia('print'), resize);   // redraw at the printed size
+    if ('ResizeObserver' in window) {
+      var ro = new ResizeObserver(resize);
+      ro.observe(canvas);
+      ro.observe(spark);
+    } else {
+      window.addEventListener('resize', resize);
+    }
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        if (visible) schedule();
+        else stop();
+      }, { threshold: 0.2 }).observe(canvas);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else schedule();
+    });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fitName(); resize(); });
+
+    resize();
+    run();
+  })();
+
+  if (!canvas && document.fonts && document.fonts.ready) document.fonts.ready.then(fitName);
+})();
+</script>
+</body>
+</html>
